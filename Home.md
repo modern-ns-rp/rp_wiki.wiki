@@ -1,0 +1,1 @@
+Welcome to the Modern Nationstates Roleplay wiki page!
